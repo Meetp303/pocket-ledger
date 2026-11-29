@@ -1,8 +1,7 @@
-window.KHARCHA_FIREBASE = {
-  apiKey: "AIzaSyCBfy_4XDxkOVpxoRYX1-YOQQcaKfDvAPI",
-  authDomain: "pocket-ledger-fcacf.firebaseapp.com",
-  projectId: "pocket-ledger-fcacf",
-  storageBucket: "pocket-ledger-fcacf.firebasestorage.app",
-  messagingSenderId: "692942563962",
-  appId: "1:692942563962:web:7b1bc7f3ef6737bb8429c3"
+// Pocket Ledger — your Google sign-in settings.
+// Replace the value below with your OAuth Client ID from:
+// Google Cloud console → Google Auth Platform → Clients → "Web client" → Client ID
+// It is not secret: each person's data is protected by their own Google sign-in and stays in their own Google Drive.
+window.PL_CONFIG = {
+  googleClientId: "692942563962-hug97t7o7us2iaqd0dbkqc3gsdqnvhto.apps.googleusercontent.com"
 };
