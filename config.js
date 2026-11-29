@@ -1,12 +1,8 @@
-// Pocket Ledger — your Firebase settings.
-// Replace everything between the { } with the firebaseConfig from:
-// Firebase console → Project settings (gear icon) → General → Your apps → Web app → "SDK setup and configuration" → Config
-// These values are not secret; your data is protected by the Firestore security rules and Google sign-in.
 window.KHARCHA_FIREBASE = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyCBfy_4XDxkOVpxoRYX1-YOQQcaKfDvAPI",
+  authDomain: "pocket-ledger-fcacf.firebaseapp.com",
+  projectId: "pocket-ledger-fcacf",
+  storageBucket: "pocket-ledger-fcacf.firebasestorage.app",
+  messagingSenderId: "692942563962",
+  appId: "1:692942563962:web:7b1bc7f3ef6737bb8429c3"
 };
